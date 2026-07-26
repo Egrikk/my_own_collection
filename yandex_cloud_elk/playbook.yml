@@ -1,0 +1,8 @@
+---
+- name: Test custom collection role
+  hosts: localhost
+  gather_facts: no
+  roles:
+    - role: my_own_namespace.yandex_cloud_elk.create_file
+      file_path: "/tmp/from_role.txt"
+      file_content: "File created by collection role"
